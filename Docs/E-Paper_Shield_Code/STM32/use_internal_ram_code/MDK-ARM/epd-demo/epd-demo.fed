@@ -1,0 +1,870 @@
+;#<FEEDBACK># ARM Linker, 5060750: Last Updated: Wed Jan 19 17:51:48 2022
+;VERSION 0.2
+;FILE dev_config.o
+DEV_Delay_us <= USED 0
+DEV_SPI_ReadByte <= USED 0
+__asm___12_DEV_Config_c_84af99c9____REV16 <= USED 0
+__asm___12_DEV_Config_c_84af99c9____REVSH <= USED 0
+__asm___12_DEV_Config_c_84af99c9____RRX <= USED 0
+;FILE diskio.o
+__asm___8_diskio_c_fd8865f0____REV16 <= USED 0
+__asm___8_diskio_c_fd8865f0____REVSH <= USED 0
+__asm___8_diskio_c_fd8865f0____RRX <= USED 0
+;FILE epd_1in54.o
+EPD_1IN54_Clear <= USED 0
+EPD_1IN54_Display <= USED 0
+EPD_1IN54_Init <= USED 0
+EPD_1IN54_ReadBusy <= USED 0
+EPD_1IN54_Sleep <= USED 0
+__asm___11_EPD_1in54_c_3c03ed6e____REV16 <= USED 0
+__asm___11_EPD_1in54_c_3c03ed6e____REVSH <= USED 0
+__asm___11_EPD_1in54_c_3c03ed6e____RRX <= USED 0
+;FILE epd_1in54_test.o
+EPD_1in54_test <= USED 0
+__asm___16_EPD_1in54_test_c_51502873____REV16 <= USED 0
+__asm___16_EPD_1in54_test_c_51502873____REVSH <= USED 0
+__asm___16_EPD_1in54_test_c_51502873____RRX <= USED 0
+;FILE epd_1in54_v2.o
+EPD_1IN54_V2_Clear <= USED 0
+EPD_1IN54_V2_Display <= USED 0
+EPD_1IN54_V2_DisplayPart <= USED 0
+EPD_1IN54_V2_DisplayPartBaseImage <= USED 0
+EPD_1IN54_V2_Init <= USED 0
+EPD_1IN54_V2_Init_Partial <= USED 0
+EPD_1IN54_V2_Sleep <= USED 0
+__asm___14_EPD_1in54_V2_c_d353842b____REV16 <= USED 0
+__asm___14_EPD_1in54_V2_c_d353842b____REVSH <= USED 0
+__asm___14_EPD_1in54_V2_c_d353842b____RRX <= USED 0
+;FILE epd_1in54_v2_test.o
+EPD_1in54_V2_test <= USED 0
+__asm___19_EPD_1in54_V2_test_c_cf3eb430____REV16 <= USED 0
+__asm___19_EPD_1in54_V2_test_c_cf3eb430____REVSH <= USED 0
+__asm___19_EPD_1in54_V2_test_c_cf3eb430____RRX <= USED 0
+;FILE epd_1in54b.o
+EPD_1IN54B_Clear <= USED 0
+EPD_1IN54B_Display <= USED 0
+EPD_1IN54B_Init <= USED 0
+EPD_1IN54B_Sleep <= USED 0
+__asm___12_EPD_1in54b_c_81dc27a6____REV16 <= USED 0
+__asm___12_EPD_1in54b_c_81dc27a6____REVSH <= USED 0
+__asm___12_EPD_1in54b_c_81dc27a6____RRX <= USED 0
+;FILE epd_1in54b_test.o
+EPD_1in54b_test <= USED 0
+__asm___17_EPD_1in54b_test_c_fd8d599f____REV16 <= USED 0
+__asm___17_EPD_1in54b_test_c_fd8d599f____REVSH <= USED 0
+__asm___17_EPD_1in54b_test_c_fd8d599f____RRX <= USED 0
+;FILE epd_1in54b_v2.o
+EPD_1IN54B_V2_Clear <= USED 0
+EPD_1IN54B_V2_Display <= USED 0
+EPD_1IN54B_V2_Init <= USED 0
+EPD_1IN54B_V2_Sleep <= USED 0
+__asm___15_EPD_1in54b_V2_c_36075c6e____REV16 <= USED 0
+__asm___15_EPD_1in54b_V2_c_36075c6e____REVSH <= USED 0
+__asm___15_EPD_1in54b_V2_c_36075c6e____RRX <= USED 0
+;FILE epd_1in54b_v2_test.o
+EPD_1in54b_V2_test <= USED 0
+__asm___20_EPD_1in54b_V2_test_c_a1807b86____REV16 <= USED 0
+__asm___20_EPD_1in54b_V2_test_c_a1807b86____REVSH <= USED 0
+__asm___20_EPD_1in54b_V2_test_c_a1807b86____RRX <= USED 0
+;FILE epd_1in54c.o
+EPD_1IN54C_Clear <= USED 0
+EPD_1IN54C_Display <= USED 0
+EPD_1IN54C_Init <= USED 0
+EPD_1IN54C_Sleep <= USED 0
+__asm___12_EPD_1in54c_c_42e83b39____REV16 <= USED 0
+__asm___12_EPD_1in54c_c_42e83b39____REVSH <= USED 0
+__asm___12_EPD_1in54c_c_42e83b39____RRX <= USED 0
+;FILE epd_1in54c_test.o
+EPD_1in54c_test <= USED 0
+__asm___17_EPD_1in54c_test_c_36d18a3a____REV16 <= USED 0
+__asm___17_EPD_1in54c_test_c_36d18a3a____REVSH <= USED 0
+__asm___17_EPD_1in54c_test_c_36d18a3a____RRX <= USED 0
+;FILE epd_2in13.o
+EPD_2IN13_Clear <= USED 0
+EPD_2IN13_Display <= USED 0
+EPD_2IN13_Init <= USED 0
+EPD_2IN13_ReadBusy <= USED 0
+EPD_2IN13_Sleep <= USED 0
+__asm___11_EPD_2in13_c_47aeb5c9____REV16 <= USED 0
+__asm___11_EPD_2in13_c_47aeb5c9____REVSH <= USED 0
+__asm___11_EPD_2in13_c_47aeb5c9____RRX <= USED 0
+;FILE epd_2in13_test.o
+EPD_2in13_test <= USED 0
+__asm___16_EPD_2in13_test_c_532d87db____REV16 <= USED 0
+__asm___16_EPD_2in13_test_c_532d87db____REVSH <= USED 0
+__asm___16_EPD_2in13_test_c_532d87db____RRX <= USED 0
+;FILE epd_2in13_v2.o
+EPD_2IN13_V2_Clear <= USED 0
+EPD_2IN13_V2_Display <= USED 0
+EPD_2IN13_V2_DisplayPart <= USED 0
+EPD_2IN13_V2_DisplayPartBaseImage <= USED 0
+EPD_2IN13_V2_Init <= USED 0
+EPD_2IN13_V2_ReadBusy <= USED 0
+EPD_2IN13_V2_Sleep <= USED 0
+__asm___14_EPD_2in13_V2_c_30bdc45f____REV16 <= USED 0
+__asm___14_EPD_2in13_V2_c_30bdc45f____REVSH <= USED 0
+__asm___14_EPD_2in13_V2_c_30bdc45f____RRX <= USED 0
+;FILE epd_2in13_v2_test.o
+EPD_2in13_V2_test <= USED 0
+__asm___19_EPD_2in13_V2_test_c_1f7e154d____REV16 <= USED 0
+__asm___19_EPD_2in13_V2_test_c_1f7e154d____REVSH <= USED 0
+__asm___19_EPD_2in13_V2_test_c_1f7e154d____RRX <= USED 0
+;FILE epd_2in13_v3.o
+EPD_2in13_V3_Clear <= USED 0
+EPD_2in13_V3_Display <= USED 0
+EPD_2in13_V3_Display_Base <= USED 0
+EPD_2in13_V3_Display_Partial <= USED 0
+EPD_2in13_V3_Init <= USED 0
+EPD_2in13_V3_ReadBusy <= USED 0
+EPD_2in13_V3_Sleep <= USED 0
+__asm___14_EPD_2in13_V3_c_b851b5d8____REV16 <= USED 0
+__asm___14_EPD_2in13_V3_c_b851b5d8____REVSH <= USED 0
+__asm___14_EPD_2in13_V3_c_b851b5d8____RRX <= USED 0
+;FILE epd_2in13_v3_test.o
+EPD_2in13_V3_test <= USED 0
+__asm___19_EPD_2in13_V3_test_c_d422c6e8____REV16 <= USED 0
+__asm___19_EPD_2in13_V3_test_c_d422c6e8____REVSH <= USED 0
+__asm___19_EPD_2in13_V3_test_c_d422c6e8____RRX <= USED 0
+;FILE epd_2in13b_v3.o
+EPD_2IN13B_V3_Clear <= USED 0
+EPD_2IN13B_V3_Display <= USED 0
+EPD_2IN13B_V3_Init <= USED 0
+EPD_2IN13B_V3_ReadBusy <= USED 0
+EPD_2IN13B_V3_Sleep <= USED 0
+__asm___15_EPD_2in13b_V3_c_149c4791____REV16 <= USED 0
+__asm___15_EPD_2in13b_V3_c_149c4791____REVSH <= USED 0
+__asm___15_EPD_2in13b_V3_c_149c4791____RRX <= USED 0
+;FILE epd_2in13b_v3_test.o
+EPD_2in13b_V3_test <= USED 0
+__asm___20_EPD_2in13b_V3_test_c_44b8e503____REV16 <= USED 0
+__asm___20_EPD_2in13b_V3_test_c_44b8e503____REVSH <= USED 0
+__asm___20_EPD_2in13b_V3_test_c_44b8e503____RRX <= USED 0
+;FILE epd_2in13bc.o
+EPD_2IN13BC_Clear <= USED 0
+EPD_2IN13BC_Display <= USED 0
+EPD_2IN13BC_Init <= USED 0
+EPD_2IN13BC_ReadBusy <= USED 0
+EPD_2IN13BC_Sleep <= USED 0
+__asm___13_EPD_2in13bc_c_f22ffb20____REV16 <= USED 0
+__asm___13_EPD_2in13bc_c_f22ffb20____REVSH <= USED 0
+__asm___13_EPD_2in13bc_c_f22ffb20____RRX <= USED 0
+;FILE epd_2in13bc_test.o
+EPD_2in13bc_test <= USED 0
+__asm___18_EPD_2in13bc_test_c_bf7673fd____REV16 <= USED 0
+__asm___18_EPD_2in13bc_test_c_bf7673fd____REVSH <= USED 0
+__asm___18_EPD_2in13bc_test_c_bf7673fd____RRX <= USED 0
+;FILE epd_2in13d.o
+EPD_2IN13D_Clear <= USED 0
+EPD_2IN13D_Display <= USED 0
+EPD_2IN13D_DisplayPart <= USED 0
+EPD_2IN13D_Init <= USED 0
+EPD_2IN13D_Sleep <= USED 0
+__asm___12_EPD_2in13d_c_87e25df4____REV16 <= USED 0
+__asm___12_EPD_2in13d_c_87e25df4____REVSH <= USED 0
+__asm___12_EPD_2in13d_c_87e25df4____RRX <= USED 0
+;FILE epd_2in13d_test.o
+EPD_2in13d_test <= USED 0
+__asm___17_EPD_2in13d_test_c_f3dbecf7____REV16 <= USED 0
+__asm___17_EPD_2in13d_test_c_f3dbecf7____REVSH <= USED 0
+__asm___17_EPD_2in13d_test_c_f3dbecf7____RRX <= USED 0
+;FILE epd_2in66.o
+EPD_2IN66_Clear <= USED 0
+EPD_2IN66_Display <= USED 0
+EPD_2IN66_Init <= USED 0
+EPD_2IN66_Init_Partial <= USED 0
+EPD_2IN66_ReadBusy <= USED 0
+EPD_2IN66_Sleep <= USED 0
+__asm___11_EPD_2in66_c_91e29f30____REV16 <= USED 0
+__asm___11_EPD_2in66_c_91e29f30____REVSH <= USED 0
+__asm___11_EPD_2in66_c_91e29f30____RRX <= USED 0
+;FILE epd_2in66_test.o
+EPD_2in66_test <= USED 0
+__asm___16_EPD_2in66_test_c_c64728e6____REV16 <= USED 0
+__asm___16_EPD_2in66_test_c_c64728e6____REVSH <= USED 0
+__asm___16_EPD_2in66_test_c_c64728e6____RRX <= USED 0
+;FILE epd_2in66b.o
+EPD_2IN66B_Clear <= USED 0
+EPD_2IN66B_Display <= USED 0
+EPD_2IN66B_Init <= USED 0
+EPD_2IN66B_Sleep <= USED 0
+__asm___12_EPD_2in66b_c_09469857____REV16 <= USED 0
+__asm___12_EPD_2in66b_c_09469857____REVSH <= USED 0
+__asm___12_EPD_2in66b_c_09469857____RRX <= USED 0
+;FILE epd_2in66b_test.o
+EPD_2in66b_test <= USED 0
+__asm___17_EPD_2in66b_test_c_7d7f2954____REV16 <= USED 0
+__asm___17_EPD_2in66b_test_c_7d7f2954____REVSH <= USED 0
+__asm___17_EPD_2in66b_test_c_7d7f2954____RRX <= USED 0
+;FILE epd_2in7.o
+EPD_2IN7_4GrayDisplay <= USED 0
+EPD_2IN7_Clear <= USED 0
+EPD_2IN7_Display <= USED 0
+EPD_2IN7_Init <= USED 0
+EPD_2IN7_Init_4Gray <= USED 0
+EPD_2IN7_Sleep <= USED 0
+__asm___10_EPD_2in7_c_7b3c4d71____REV16 <= USED 0
+__asm___10_EPD_2in7_c_7b3c4d71____REVSH <= USED 0
+__asm___10_EPD_2in7_c_7b3c4d71____RRX <= USED 0
+;FILE epd_2in7_test.o
+EPD_2in7_test <= USED 0
+__asm___15_EPD_2in7_test_c_f3ce23fd____REV16 <= USED 0
+__asm___15_EPD_2in7_test_c_f3ce23fd____REVSH <= USED 0
+__asm___15_EPD_2in7_test_c_f3ce23fd____RRX <= USED 0
+;FILE epd_2in7b.o
+EPD_2IN7B_Clear <= USED 0
+EPD_2IN7B_Display <= USED 0
+EPD_2IN7B_Init <= USED 0
+EPD_2IN7B_Sleep <= USED 0
+__asm___11_EPD_2in7b_c_353db936____REV16 <= USED 0
+__asm___11_EPD_2in7b_c_353db936____REVSH <= USED 0
+__asm___11_EPD_2in7b_c_353db936____RRX <= USED 0
+;FILE epd_2in7b_test.o
+EPD_2in7b_test <= USED 0
+__asm___16_EPD_2in7b_test_c_f72f69b3____REV16 <= USED 0
+__asm___16_EPD_2in7b_test_c_f72f69b3____REVSH <= USED 0
+__asm___16_EPD_2in7b_test_c_f72f69b3____RRX <= USED 0
+;FILE epd_2in7b_v2.o
+EPD_2IN7B_V2_Clear <= USED 0
+EPD_2IN7B_V2_Display <= USED 0
+EPD_2IN7B_V2_Init <= USED 0
+EPD_2IN7B_V2_Sleep <= USED 0
+__asm___14_EPD_2in7b_V2_c_d52cd3f5____REV16 <= USED 0
+__asm___14_EPD_2in7b_V2_c_d52cd3f5____REVSH <= USED 0
+__asm___14_EPD_2in7b_V2_c_d52cd3f5____RRX <= USED 0
+;FILE epd_2in7b_v2_test.o
+EPD_2in7b_V2_test <= USED 0
+__asm___19_EPD_2in7b_V2_test_c_7749303f____REV16 <= USED 0
+__asm___19_EPD_2in7b_V2_test_c_7749303f____REVSH <= USED 0
+__asm___19_EPD_2in7b_V2_test_c_7749303f____RRX <= USED 0
+;FILE epd_2in9.o
+EPD_2IN9_Clear <= USED 0
+EPD_2IN9_Display <= USED 0
+EPD_2IN9_Init <= USED 0
+EPD_2IN9_ReadBusy <= USED 0
+EPD_2IN9_Sleep <= USED 0
+__asm___10_EPD_2in9_c_265c10f9____REV16 <= USED 0
+__asm___10_EPD_2in9_c_265c10f9____REVSH <= USED 0
+__asm___10_EPD_2in9_c_265c10f9____RRX <= USED 0
+;FILE epd_2in9_test.o
+EPD_2in9_test <= USED 0
+__asm___15_EPD_2in9_test_c_c9c4428d____REV16 <= USED 0
+__asm___15_EPD_2in9_test_c_c9c4428d____REVSH <= USED 0
+__asm___15_EPD_2in9_test_c_c9c4428d____RRX <= USED 0
+;FILE epd_2in9_v2.o
+EPD_2IN9_V2_Clear <= USED 0
+EPD_2IN9_V2_Display <= USED 0
+EPD_2IN9_V2_Display_Base <= USED 0
+EPD_2IN9_V2_Display_Partial <= USED 0
+EPD_2IN9_V2_Init <= USED 0
+EPD_2IN9_V2_ReadBusy <= USED 0
+EPD_2IN9_V2_Sleep <= USED 0
+__asm___13_EPD_2in9_V2_c_9312d2ec____REV16 <= USED 0
+__asm___13_EPD_2in9_V2_c_9312d2ec____REVSH <= USED 0
+__asm___13_EPD_2in9_V2_c_9312d2ec____RRX <= USED 0
+;FILE epd_2in9_v2_test.o
+EPD_2in9_V2_test <= USED 0
+__asm___18_EPD_2in9_V2_test_c_18143e02____REV16 <= USED 0
+__asm___18_EPD_2in9_V2_test_c_18143e02____REVSH <= USED 0
+__asm___18_EPD_2in9_V2_test_c_18143e02____RRX <= USED 0
+;FILE epd_2in9b_v3.o
+EPD_2IN9B_V3_Clear <= USED 0
+EPD_2IN9B_V3_Display <= USED 0
+EPD_2IN9B_V3_Init <= USED 0
+EPD_2IN9B_V3_ReadBusy <= USED 0
+EPD_2IN9B_V3_Sleep <= USED 0
+__asm___14_EPD_2in9b_V3_c_156b7463____REV16 <= USED 0
+__asm___14_EPD_2in9b_V3_c_156b7463____REVSH <= USED 0
+__asm___14_EPD_2in9b_V3_c_156b7463____RRX <= USED 0
+;FILE epd_2in9b_v3_test.o
+EPD_2in9b_V3_test <= USED 0
+__asm___19_EPD_2in9b_V3_test_c_a2dcd329____REV16 <= USED 0
+__asm___19_EPD_2in9b_V3_test_c_a2dcd329____REVSH <= USED 0
+__asm___19_EPD_2in9b_V3_test_c_a2dcd329____RRX <= USED 0
+;FILE epd_2in9bc.o
+EPD_2IN9BC_Clear <= USED 0
+EPD_2IN9BC_Display <= USED 0
+EPD_2IN9BC_Init <= USED 0
+EPD_2IN9BC_ReadBusy <= USED 0
+EPD_2IN9BC_Sleep <= USED 0
+__asm___12_EPD_2in9bc_c_6945319e____REV16 <= USED 0
+__asm___12_EPD_2in9bc_c_6945319e____REVSH <= USED 0
+__asm___12_EPD_2in9bc_c_6945319e____RRX <= USED 0
+;FILE epd_2in9bc_test.o
+EPD_2in9bc_test <= USED 0
+__asm___17_EPD_2in9bc_test_c_b89925f9____REV16 <= USED 0
+__asm___17_EPD_2in9bc_test_c_b89925f9____REVSH <= USED 0
+__asm___17_EPD_2in9bc_test_c_b89925f9____RRX <= USED 0
+;FILE epd_2in9d.o
+EPD_2IN9D_Clear <= USED 0
+EPD_2IN9D_Display <= USED 0
+EPD_2IN9D_DisplayPart <= USED 0
+EPD_2IN9D_Init <= USED 0
+EPD_2IN9D_ReadBusy <= USED 0
+EPD_2IN9D_Sleep <= USED 0
+__asm___11_EPD_2in9d_c_18ed2026____REV16 <= USED 0
+__asm___11_EPD_2in9d_c_18ed2026____REVSH <= USED 0
+__asm___11_EPD_2in9d_c_18ed2026____RRX <= USED 0
+;FILE epd_2in9d_test.o
+EPD_2in9d_test <= USED 0
+__asm___16_EPD_2in9d_test_c_7149f1f3____REV16 <= USED 0
+__asm___16_EPD_2in9d_test_c_7149f1f3____REVSH <= USED 0
+__asm___16_EPD_2in9d_test_c_7149f1f3____RRX <= USED 0
+;FILE epd_3in7.o
+EPD_3IN7_1Gray_Clear <= USED 0
+EPD_3IN7_1Gray_Display <= USED 0
+EPD_3IN7_1Gray_Display_Part <= USED 0
+EPD_3IN7_1Gray_Init <= USED 0
+EPD_3IN7_4Gray_Clear <= USED 0
+EPD_3IN7_4Gray_Display <= USED 0
+EPD_3IN7_4Gray_Display_picture <= USED 0
+EPD_3IN7_4Gray_Init <= USED 0
+EPD_3IN7_Load_LUT <= USED 0
+EPD_3IN7_Sleep <= USED 0
+__asm___10_EPD_3in7_c_c037492b____REV16 <= USED 0
+__asm___10_EPD_3in7_c_c037492b____REVSH <= USED 0
+__asm___10_EPD_3in7_c_c037492b____RRX <= USED 0
+;FILE epd_3in7_test.o
+EPD_3in7_test <= USED 0
+__asm___15_EPD_3in7_test_c_e4b537be____REV16 <= USED 0
+__asm___15_EPD_3in7_test_c_e4b537be____REVSH <= USED 0
+__asm___15_EPD_3in7_test_c_e4b537be____RRX <= USED 0
+;FILE epd_4in01f.o
+EPD_4IN01F_Clear <= USED 0
+EPD_4IN01F_Display <= USED 0
+EPD_4IN01F_Display_part <= USED 0
+EPD_4IN01F_Init <= USED 0
+EPD_4IN01F_Sleep <= USED 0
+__asm___12_EPD_4in01f_c_79aa270b____REV16 <= USED 0
+__asm___12_EPD_4in01f_c_79aa270b____REVSH <= USED 0
+__asm___12_EPD_4in01f_c_79aa270b____RRX <= USED 0
+;FILE epd_4in01f_test.o
+EPD_4IN01F_test <= USED 0
+__asm___17_EPD_4in01f_test_c_c793124d____REV16 <= USED 0
+__asm___17_EPD_4in01f_test_c_c793124d____REVSH <= USED 0
+__asm___17_EPD_4in01f_test_c_c793124d____RRX <= USED 0
+;FILE epd_4in2.o
+EPD_4IN2_Display <= USED 0
+EPD_4IN2_Init_4Gray <= USED 0
+__asm___10_EPD_4in2_c_cabc38c2____REV16 <= USED 0
+__asm___10_EPD_4in2_c_cabc38c2____REVSH <= USED 0
+__asm___10_EPD_4in2_c_cabc38c2____RRX <= USED 0
+;FILE epd_4in2_test.o
+__asm___15_EPD_4in2_test_c_d019cbc4____REV16 <= USED 0
+__asm___15_EPD_4in2_test_c_d019cbc4____REVSH <= USED 0
+__asm___15_EPD_4in2_test_c_d019cbc4____RRX <= USED 0
+;FILE epd_4in2b_v2.o
+EPD_4IN2B_V2_Clear <= USED 0
+EPD_4IN2B_V2_Display <= USED 0
+EPD_4IN2B_V2_Display_Half <= USED 0
+EPD_4IN2B_V2_Init <= USED 0
+EPD_4IN2B_V2_ReadBusy <= USED 0
+EPD_4IN2B_V2_Sleep <= USED 0
+EPD_4IN2B_V2_UpdateDisplay <= USED 0
+__asm___14_EPD_4in2b_V2_c_12a593b8____REV16 <= USED 0
+__asm___14_EPD_4in2b_V2_c_12a593b8____REVSH <= USED 0
+__asm___14_EPD_4in2b_V2_c_12a593b8____RRX <= USED 0
+;FILE epd_4in2b_v2_test.o
+EPD_4in2b_V2_test <= USED 0
+__asm___19_EPD_4in2b_V2_test_c_318524a6____REV16 <= USED 0
+__asm___19_EPD_4in2b_V2_test_c_318524a6____REVSH <= USED 0
+__asm___19_EPD_4in2b_V2_test_c_318524a6____RRX <= USED 0
+;FILE epd_4in2bc.o
+EPD_4IN2BC_Clear <= USED 0
+EPD_4IN2BC_Display <= USED 0
+EPD_4IN2BC_Display_Half <= USED 0
+EPD_4IN2BC_Init <= USED 0
+EPD_4IN2BC_ReadBusy <= USED 0
+EPD_4IN2BC_Sleep <= USED 0
+EPD_4IN2BC_UpdateDisplay <= USED 0
+__asm___12_EPD_4in2bc_c_3a2d4162____REV16 <= USED 0
+__asm___12_EPD_4in2bc_c_3a2d4162____REVSH <= USED 0
+__asm___12_EPD_4in2bc_c_3a2d4162____RRX <= USED 0
+;FILE epd_4in2bc_test.o
+EPD_4in2bc_test <= USED 0
+__asm___17_EPD_4in2bc_test_c_0d46f3ec____REV16 <= USED 0
+__asm___17_EPD_4in2bc_test_c_0d46f3ec____REVSH <= USED 0
+__asm___17_EPD_4in2bc_test_c_0d46f3ec____RRX <= USED 0
+;FILE epd_5in65f.o
+EPD_5IN65F_Clear <= USED 0
+EPD_5IN65F_Display <= USED 0
+EPD_5IN65F_Display_part <= USED 0
+EPD_5IN65F_Init <= USED 0
+EPD_5IN65F_Sleep <= USED 0
+__asm___12_EPD_5in65f_c_8a04d55f____REV16 <= USED 0
+__asm___12_EPD_5in65f_c_8a04d55f____REVSH <= USED 0
+__asm___12_EPD_5in65f_c_8a04d55f____RRX <= USED 0
+;FILE epd_5in65f_test.o
+EPD_5IN65f_test <= USED 0
+__asm___17_EPD_5in65f_test_c_3391e52f____REV16 <= USED 0
+__asm___17_EPD_5in65f_test_c_3391e52f____REVSH <= USED 0
+__asm___17_EPD_5in65f_test_c_3391e52f____RRX <= USED 0
+;FILE epd_5in83.o
+EPD_5IN83_Clear <= USED 0
+EPD_5IN83_Display <= USED 0
+EPD_5IN83_Display_OneQuarter <= USED 0
+EPD_5IN83_Init <= USED 0
+EPD_5IN83_Sleep <= USED 0
+EPD_5IN83_UpdateDisplay <= USED 0
+__asm___11_EPD_5in83_c_e1d70cc2____REV16 <= USED 0
+__asm___11_EPD_5in83_c_e1d70cc2____REVSH <= USED 0
+__asm___11_EPD_5in83_c_e1d70cc2____RRX <= USED 0
+;FILE epd_5in83_test.o
+EPD_5in83_test <= USED 0
+__asm___16_EPD_5in83_test_c_2469d971____REV16 <= USED 0
+__asm___16_EPD_5in83_test_c_2469d971____REVSH <= USED 0
+__asm___16_EPD_5in83_test_c_2469d971____RRX <= USED 0
+;FILE epd_5in83_v2.o
+EPD_5in83_V2_Clear <= USED 0
+EPD_5in83_V2_Display <= USED 0
+EPD_5in83_V2_Display_Quarter <= USED 0
+EPD_5in83_V2_Init <= USED 0
+EPD_5in83_V2_Sleep <= USED 0
+__asm___14_EPD_5in83_V2_c_20210d99____REV16 <= USED 0
+__asm___14_EPD_5in83_V2_c_20210d99____REVSH <= USED 0
+__asm___14_EPD_5in83_V2_c_20210d99____RRX <= USED 0
+;FILE epd_5in83_v2_test.o
+EPD_5in83_V2_test <= USED 0
+__asm___19_EPD_5in83_V2_test_c_9e1838df____REV16 <= USED 0
+__asm___19_EPD_5in83_V2_test_c_9e1838df____REVSH <= USED 0
+__asm___19_EPD_5in83_V2_test_c_9e1838df____RRX <= USED 0
+;FILE epd_5in83b_v2.o
+EPD_5IN83B_V2_Clear <= USED 0
+EPD_5IN83B_V2_Display <= USED 0
+EPD_5IN83B_V2_DisplayPicture <= USED 0
+EPD_5IN83B_V2_Init <= USED 0
+EPD_5IN83B_V2_Sleep <= USED 0
+EPD_5IN83B_V2_WaitUntilIdle <= USED 0
+__asm___15_EPD_5in83b_V2_c_6c0b2820____REV16 <= USED 0
+__asm___15_EPD_5in83b_V2_c_6c0b2820____REVSH <= USED 0
+__asm___15_EPD_5in83b_V2_c_6c0b2820____RRX <= USED 0
+;FILE epd_5in83b_v2_test.o
+EPD_5in83b_V2_test <= USED 0
+__asm___20_EPD_5in83b_V2_test_c_9164a2e3____REV16 <= USED 0
+__asm___20_EPD_5in83b_V2_test_c_9164a2e3____REVSH <= USED 0
+__asm___20_EPD_5in83b_V2_test_c_9164a2e3____RRX <= USED 0
+;FILE epd_5in83bc.o
+EPD_5IN83BC_Clear <= USED 0
+EPD_5IN83BC_Display <= USED 0
+EPD_5IN83BC_DisplayHalfScreen <= USED 0
+EPD_5IN83BC_Display_OneEighth <= USED 0
+EPD_5IN83BC_Init <= USED 0
+EPD_5IN83BC_ReadBusy <= USED 0
+EPD_5IN83BC_Sleep <= USED 0
+EPD_5IN83BC_UpdateDisplay <= USED 0
+__asm___13_EPD_5in83bc_c_884309bd____REV16 <= USED 0
+__asm___13_EPD_5in83bc_c_884309bd____REVSH <= USED 0
+__asm___13_EPD_5in83bc_c_884309bd____RRX <= USED 0
+;FILE epd_5in83bc_test.o
+EPD_5in83bc_test <= USED 0
+__asm___18_EPD_5in83bc_test_c_674d2c29____REV16 <= USED 0
+__asm___18_EPD_5in83bc_test_c_674d2c29____REVSH <= USED 0
+__asm___18_EPD_5in83bc_test_c_674d2c29____RRX <= USED 0
+;FILE epd_7in5.o
+EPD_7IN5_Clear <= USED 0
+EPD_7IN5_Display <= USED 0
+EPD_7IN5_Display_OneSixth <= USED 0
+EPD_7IN5_Init <= USED 0
+EPD_7IN5_ReadBusy <= USED 0
+EPD_7IN5_Sleep <= USED 0
+EPD_7IN5_UpdateDisplay <= USED 0
+__asm___10_EPD_7in5_c_c6f201db____REV16 <= USED 0
+__asm___10_EPD_7in5_c_c6f201db____REVSH <= USED 0
+__asm___10_EPD_7in5_c_c6f201db____RRX <= USED 0
+;FILE epd_7in5_hd.o
+EPD_7IN5_HD_Clear <= USED 0
+EPD_7IN5_HD_Display <= USED 0
+EPD_7IN5_HD_DisplayImage <= USED 0
+EPD_7IN5_HD_Init <= USED 0
+EPD_7IN5_HD_Sleep <= USED 0
+EPD_7IN5_HD_WritePicture <= USED 0
+__asm___13_EPD_7in5_HD_c_fbe10a08____REV16 <= USED 0
+__asm___13_EPD_7in5_HD_c_fbe10a08____REVSH <= USED 0
+__asm___13_EPD_7in5_HD_c_fbe10a08____RRX <= USED 0
+;FILE epd_7in5_hd_test.o
+EPD_7in5_HD_test <= USED 0
+__asm___18_EPD_7in5_HD_test_c_8c19b349____REV16 <= USED 0
+__asm___18_EPD_7in5_HD_test_c_8c19b349____REVSH <= USED 0
+__asm___18_EPD_7in5_HD_test_c_8c19b349____RRX <= USED 0
+;FILE epd_7in5_test.o
+EPD_7in5_test <= USED 0
+__asm___15_EPD_7in5_test_c_f491c7b9____REV16 <= USED 0
+__asm___15_EPD_7in5_test_c_f491c7b9____REVSH <= USED 0
+__asm___15_EPD_7in5_test_c_f491c7b9____RRX <= USED 0
+;FILE epd_7in5_v2.o
+EPD_7IN5_V2_Clear <= USED 0
+EPD_7IN5_V2_ClearBlack <= USED 0
+EPD_7IN5_V2_Display <= USED 0
+EPD_7IN5_V2_Init <= USED 0
+EPD_7IN5_V2_Sleep <= USED 0
+EPD_7IN5_V2_WritePicture <= USED 0
+__asm___13_EPD_7in5_V2_c_117b0347____REV16 <= USED 0
+__asm___13_EPD_7in5_V2_c_117b0347____REVSH <= USED 0
+__asm___13_EPD_7in5_V2_c_117b0347____RRX <= USED 0
+;FILE epd_7in5_v2_test.o
+EPD_7in5_V2_test <= USED 0
+__asm___18_EPD_7in5_V2_test_c_6683ba06____REV16 <= USED 0
+__asm___18_EPD_7in5_V2_test_c_6683ba06____REVSH <= USED 0
+__asm___18_EPD_7in5_V2_test_c_6683ba06____RRX <= USED 0
+;FILE epd_7in5b_hd.o
+EPD_7IN5B_HD_Clear <= USED 0
+EPD_7IN5B_HD_ClearBlack <= USED 0
+EPD_7IN5B_HD_ClearRed <= USED 0
+EPD_7IN5B_HD_Display <= USED 0
+EPD_7IN5B_HD_DisplayImage <= USED 0
+EPD_7IN5B_HD_DisplayPicture <= USED 0
+EPD_7IN5B_HD_Init <= USED 0
+EPD_7IN5B_HD_Sleep <= USED 0
+EPD_7IN5B_HD_WaitUntilIdle <= USED 0
+__asm___14_EPD_7in5b_HD_c_d2b77cd0____REV16 <= USED 0
+__asm___14_EPD_7in5b_HD_c_d2b77cd0____REVSH <= USED 0
+__asm___14_EPD_7in5b_HD_c_d2b77cd0____RRX <= USED 0
+;FILE epd_7in5b_hd_test.o
+EPD_7in5b_HD_test <= USED 0
+__asm___19_EPD_7in5b_HD_test_c_84095a5e____REV16 <= USED 0
+__asm___19_EPD_7in5b_HD_test_c_84095a5e____REVSH <= USED 0
+__asm___19_EPD_7in5b_HD_test_c_84095a5e____RRX <= USED 0
+;FILE epd_7in5b_v2.o
+EPD_7IN5B_V2_Clear <= USED 0
+EPD_7IN5B_V2_Display <= USED 0
+EPD_7IN5B_V2_Display_OneSixth <= USED 0
+EPD_7IN5B_V2_Init <= USED 0
+EPD_7IN5B_V2_ReadBusy <= USED 0
+EPD_7IN5B_V2_Sleep <= USED 0
+EPD_7IN5B_V2_UpdateDisplay <= USED 0
+__asm___14_EPD_7in5b_V2_c_24f262fc____REV16 <= USED 0
+__asm___14_EPD_7in5b_V2_c_24f262fc____REVSH <= USED 0
+__asm___14_EPD_7in5b_V2_c_24f262fc____RRX <= USED 0
+;FILE epd_7in5b_v2_test.o
+EPD_7in5b_V2_test <= USED 0
+__asm___19_EPD_7in5b_V2_test_c_6e935311____REV16 <= USED 0
+__asm___19_EPD_7in5b_V2_test_c_6e935311____REVSH <= USED 0
+__asm___19_EPD_7in5b_V2_test_c_6e935311____RRX <= USED 0
+;FILE epd_7in5bc.o
+EPD_7IN5BC_Clear <= USED 0
+EPD_7IN5BC_Display <= USED 0
+EPD_7IN5BC_DisplayHalfScreen <= USED 0
+EPD_7IN5BC_Display_OneSixth <= USED 0
+EPD_7IN5BC_Init <= USED 0
+EPD_7IN5BC_ReadBusy <= USED 0
+EPD_7IN5BC_Sleep <= USED 0
+EPD_7IN5BC_UpdateDisplay <= USED 0
+__asm___12_EPD_7in5bc_c_5fc8c294____REV16 <= USED 0
+__asm___12_EPD_7in5bc_c_5fc8c294____REVSH <= USED 0
+__asm___12_EPD_7in5bc_c_5fc8c294____RRX <= USED 0
+;FILE epd_7in5bc_test.o
+EPD_7in5bc_test <= USED 0
+__asm___17_EPD_7in5bc_test_c_9e619cf4____REV16 <= USED 0
+__asm___17_EPD_7in5bc_test_c_9e619cf4____REVSH <= USED 0
+__asm___17_EPD_7in5bc_test_c_9e619cf4____RRX <= USED 0
+;FILE fatfs.o
+__asm___7_fatfs_c_ff45d98e____REV16 <= USED 0
+__asm___7_fatfs_c_ff45d98e____REVSH <= USED 0
+__asm___7_fatfs_c_ff45d98e____RRX <= USED 0
+;FILE ff.o
+__asm___4_ff_c_3f41df3e____REV16 <= USED 0
+__asm___4_ff_c_3f41df3e____REVSH <= USED 0
+__asm___4_ff_c_3f41df3e____RRX <= USED 0
+f_chmod <= USED 0
+f_closedir <= USED 0
+f_getfree <= USED 0
+f_gets <= USED 0
+f_mkdir <= USED 0
+f_mkfs <= USED 0
+f_printf <= USED 0
+f_putc <= USED 0
+f_puts <= USED 0
+f_readdir <= USED 0
+f_rename <= USED 0
+f_stat <= USED 0
+f_truncate <= USED 0
+f_unlink <= USED 0
+f_utime <= USED 0
+f_write <= USED 0
+;FILE ff_gen_drv.o
+FATFS_GetAttachedDriversNbr <= USED 0
+FATFS_UnLinkDriver <= USED 0
+FATFS_UnLinkDriverEx <= USED 0
+__asm___12_ff_gen_drv_c_disk____REV16 <= USED 0
+__asm___12_ff_gen_drv_c_disk____REVSH <= USED 0
+__asm___12_ff_gen_drv_c_disk____RRX <= USED 0
+;FILE gpio.o
+__asm___6_gpio_c_62724882____REV16 <= USED 0
+__asm___6_gpio_c_62724882____REVSH <= USED 0
+__asm___6_gpio_c_62724882____RRX <= USED 0
+;FILE gui_paint.o
+DrawBitMap_DataInversion <= USED 0
+Paint_ClearWindows <= USED 0
+Paint_DrawBitMap <= USED 0
+Paint_DrawBitMap_Block <= USED 0
+Paint_DrawTime <= USED 0
+Paint_SetMirroring <= USED 0
+Paint_SetRotate <= USED 0
+Paint_SetScale <= USED 0
+__asm___11_GUI_Paint_c_f1a5a3c1____REV16 <= USED 0
+__asm___11_GUI_Paint_c_f1a5a3c1____REVSH <= USED 0
+__asm___11_GUI_Paint_c_f1a5a3c1____RRX <= USED 0
+;FILE main.o
+__asm___6_main_c_main____REV16 <= USED 0
+__asm___6_main_c_main____REVSH <= USED 0
+__asm___6_main_c_main____RRX <= USED 0
+;FILE sd_card_app.o
+SDCard_ReadBMP <= USED 0
+SDCard_Read_4GrayBMP <= USED 0
+__asm___13_SD_Card_APP_c_f30772f6____REV16 <= USED 0
+__asm___13_SD_Card_APP_c_f30772f6____REVSH <= USED 0
+__asm___13_SD_Card_APP_c_f30772f6____RRX <= USED 0
+;FILE sd_card_drive.o
+BSP_SD_Erase <= USED 0
+__asm___15_SD_Card_Drive_c_SdStatus____REV16 <= USED 0
+__asm___15_SD_Card_Drive_c_SdStatus____REVSH <= USED 0
+__asm___15_SD_Card_Drive_c_SdStatus____RRX <= USED 0
+;FILE sd_card_interface.o
+SD_IO_ReadData <= USED 0
+SD_IO_WriteData <= USED 0
+__asm___19_SD_Card_Interface_c_d71ca6d9____REV16 <= USED 0
+__asm___19_SD_Card_Interface_c_d71ca6d9____REVSH <= USED 0
+__asm___19_SD_Card_Interface_c_d71ca6d9____RRX <= USED 0
+;FILE spi.o
+HAL_SPI_MspDeInit <= USED 0
+__asm___5_spi_c_a276374e____REV16 <= USED 0
+__asm___5_spi_c_a276374e____REVSH <= USED 0
+__asm___5_spi_c_a276374e____RRX <= USED 0
+;FILE startup_stm32f103xb.o
+;FILE stm32f1xx_hal.o
+HAL_DBGMCU_DisableDBGSleepMode <= USED 0
+HAL_DBGMCU_DisableDBGStandbyMode <= USED 0
+HAL_DBGMCU_DisableDBGStopMode <= USED 0
+HAL_DBGMCU_EnableDBGSleepMode <= USED 0
+HAL_DBGMCU_EnableDBGStandbyMode <= USED 0
+HAL_DBGMCU_EnableDBGStopMode <= USED 0
+HAL_DeInit <= USED 0
+HAL_GetDEVID <= USED 0
+HAL_GetHalVersion <= USED 0
+HAL_GetREVID <= USED 0
+HAL_GetTickFreq <= USED 0
+HAL_GetTickPrio <= USED 0
+HAL_GetUID <= USED 0
+HAL_MspDeInit <= USED 0
+HAL_ResumeTick <= USED 0
+HAL_SetTickFreq <= USED 0
+HAL_SuspendTick <= USED 0
+__asm___15_stm32f1xx_hal_c_3da258af____REV16 <= USED 0
+__asm___15_stm32f1xx_hal_c_3da258af____REVSH <= USED 0
+__asm___15_stm32f1xx_hal_c_3da258af____RRX <= USED 0
+;FILE stm32f1xx_hal_cortex.o
+HAL_NVIC_ClearPendingIRQ <= USED 0
+HAL_NVIC_DisableIRQ <= USED 0
+HAL_NVIC_EnableIRQ <= USED 0
+HAL_NVIC_GetActive <= USED 0
+HAL_NVIC_GetPendingIRQ <= USED 0
+HAL_NVIC_GetPriority <= USED 0
+HAL_NVIC_GetPriorityGrouping <= USED 0
+HAL_NVIC_SetPendingIRQ <= USED 0
+HAL_NVIC_SystemReset <= USED 0
+__asm___22_stm32f1xx_hal_cortex_c_2992dbc0____REV16 <= USED 0
+__asm___22_stm32f1xx_hal_cortex_c_2992dbc0____REVSH <= USED 0
+__asm___22_stm32f1xx_hal_cortex_c_2992dbc0____RRX <= USED 0
+;FILE stm32f1xx_hal_dma.o
+HAL_DMA_Abort <= USED 0
+HAL_DMA_Abort_IT <= USED 0
+HAL_DMA_DeInit <= USED 0
+HAL_DMA_GetError <= USED 0
+HAL_DMA_GetState <= USED 0
+HAL_DMA_IRQHandler <= USED 0
+HAL_DMA_Init <= USED 0
+HAL_DMA_PollForTransfer <= USED 0
+HAL_DMA_RegisterCallback <= USED 0
+HAL_DMA_Start <= USED 0
+HAL_DMA_Start_IT <= USED 0
+HAL_DMA_UnRegisterCallback <= USED 0
+__asm___19_stm32f1xx_hal_dma_c_c25f65ec____REV16 <= USED 0
+__asm___19_stm32f1xx_hal_dma_c_c25f65ec____REVSH <= USED 0
+__asm___19_stm32f1xx_hal_dma_c_c25f65ec____RRX <= USED 0
+;FILE stm32f1xx_hal_flash.o
+FLASH_WaitForLastOperation <= USED 0
+HAL_FLASH_EndOfOperationCallback <= USED 0
+HAL_FLASH_GetError <= USED 0
+HAL_FLASH_IRQHandler <= USED 0
+HAL_FLASH_Lock <= USED 0
+HAL_FLASH_OB_Launch <= USED 0
+HAL_FLASH_OB_Lock <= USED 0
+HAL_FLASH_OB_Unlock <= USED 0
+HAL_FLASH_OperationErrorCallback <= USED 0
+HAL_FLASH_Program <= USED 0
+HAL_FLASH_Program_IT <= USED 0
+HAL_FLASH_Unlock <= USED 0
+__asm___21_stm32f1xx_hal_flash_c_48aa8f3e____REV16 <= USED 0
+__asm___21_stm32f1xx_hal_flash_c_48aa8f3e____REVSH <= USED 0
+__asm___21_stm32f1xx_hal_flash_c_48aa8f3e____RRX <= USED 0
+;FILE stm32f1xx_hal_flash_ex.o
+FLASH_PageErase <= USED 0
+HAL_FLASHEx_Erase <= USED 0
+HAL_FLASHEx_Erase_IT <= USED 0
+HAL_FLASHEx_OBErase <= USED 0
+HAL_FLASHEx_OBGetConfig <= USED 0
+HAL_FLASHEx_OBGetUserData <= USED 0
+HAL_FLASHEx_OBProgram <= USED 0
+__asm___24_stm32f1xx_hal_flash_ex_c_6648b60e____REV16 <= USED 0
+__asm___24_stm32f1xx_hal_flash_ex_c_6648b60e____REVSH <= USED 0
+__asm___24_stm32f1xx_hal_flash_ex_c_6648b60e____RRX <= USED 0
+;FILE stm32f1xx_hal_gpio.o
+HAL_GPIO_DeInit <= USED 0
+HAL_GPIO_EXTI_Callback <= USED 0
+HAL_GPIO_EXTI_IRQHandler <= USED 0
+HAL_GPIO_LockPin <= USED 0
+HAL_GPIO_TogglePin <= USED 0
+__asm___20_stm32f1xx_hal_gpio_c_ea787061____REV16 <= USED 0
+__asm___20_stm32f1xx_hal_gpio_c_ea787061____REVSH <= USED 0
+__asm___20_stm32f1xx_hal_gpio_c_ea787061____RRX <= USED 0
+;FILE stm32f1xx_hal_gpio_ex.o
+HAL_GPIOEx_ConfigEventout <= USED 0
+HAL_GPIOEx_DisableEventout <= USED 0
+HAL_GPIOEx_EnableEventout <= USED 0
+__asm___23_stm32f1xx_hal_gpio_ex_c_61b0f410____REV16 <= USED 0
+__asm___23_stm32f1xx_hal_gpio_ex_c_61b0f410____REVSH <= USED 0
+__asm___23_stm32f1xx_hal_gpio_ex_c_61b0f410____RRX <= USED 0
+;FILE stm32f1xx_hal_msp.o
+__asm___19_stm32f1xx_hal_msp_c_d46e2bee____REV16 <= USED 0
+__asm___19_stm32f1xx_hal_msp_c_d46e2bee____REVSH <= USED 0
+__asm___19_stm32f1xx_hal_msp_c_d46e2bee____RRX <= USED 0
+;FILE stm32f1xx_hal_pwr.o
+HAL_PWR_ConfigPVD <= USED 0
+HAL_PWR_DeInit <= USED 0
+HAL_PWR_DisableBkUpAccess <= USED 0
+HAL_PWR_DisablePVD <= USED 0
+HAL_PWR_DisableSEVOnPend <= USED 0
+HAL_PWR_DisableSleepOnExit <= USED 0
+HAL_PWR_DisableWakeUpPin <= USED 0
+HAL_PWR_EnableBkUpAccess <= USED 0
+HAL_PWR_EnablePVD <= USED 0
+HAL_PWR_EnableSEVOnPend <= USED 0
+HAL_PWR_EnableSleepOnExit <= USED 0
+HAL_PWR_EnableWakeUpPin <= USED 0
+HAL_PWR_EnterSLEEPMode <= USED 0
+HAL_PWR_EnterSTANDBYMode <= USED 0
+HAL_PWR_EnterSTOPMode <= USED 0
+HAL_PWR_PVDCallback <= USED 0
+HAL_PWR_PVD_IRQHandler <= USED 0
+__asm___19_stm32f1xx_hal_pwr_c_f2cfe8be____REV16 <= USED 0
+__asm___19_stm32f1xx_hal_pwr_c_f2cfe8be____REVSH <= USED 0
+__asm___19_stm32f1xx_hal_pwr_c_f2cfe8be____RRX <= USED 0
+;FILE stm32f1xx_hal_rcc.o
+HAL_RCC_CSSCallback <= USED 0
+HAL_RCC_DeInit <= USED 0
+HAL_RCC_DisableCSS <= USED 0
+HAL_RCC_EnableCSS <= USED 0
+HAL_RCC_GetClockConfig <= USED 0
+HAL_RCC_GetOscConfig <= USED 0
+HAL_RCC_MCOConfig <= USED 0
+HAL_RCC_NMI_IRQHandler <= USED 0
+__asm___19_stm32f1xx_hal_rcc_c_b7071a4b____REV16 <= USED 0
+__asm___19_stm32f1xx_hal_rcc_c_b7071a4b____REVSH <= USED 0
+__asm___19_stm32f1xx_hal_rcc_c_b7071a4b____RRX <= USED 0
+;FILE stm32f1xx_hal_rcc_ex.o
+HAL_RCCEx_GetPeriphCLKConfig <= USED 0
+HAL_RCCEx_GetPeriphCLKFreq <= USED 0
+HAL_RCCEx_PeriphCLKConfig <= USED 0
+__asm___22_stm32f1xx_hal_rcc_ex_c_bed13b44____REV16 <= USED 0
+__asm___22_stm32f1xx_hal_rcc_ex_c_bed13b44____REVSH <= USED 0
+__asm___22_stm32f1xx_hal_rcc_ex_c_bed13b44____RRX <= USED 0
+;FILE stm32f1xx_hal_spi.o
+HAL_SPI_Abort <= USED 0
+HAL_SPI_AbortCpltCallback <= USED 0
+HAL_SPI_Abort_IT <= USED 0
+HAL_SPI_DMAPause <= USED 0
+HAL_SPI_DMAResume <= USED 0
+HAL_SPI_DMAStop <= USED 0
+HAL_SPI_DeInit <= USED 0
+HAL_SPI_ErrorCallback <= USED 0
+HAL_SPI_GetError <= USED 0
+HAL_SPI_GetState <= USED 0
+HAL_SPI_IRQHandler <= USED 0
+HAL_SPI_Receive <= USED 0
+HAL_SPI_Receive_DMA <= USED 0
+HAL_SPI_Receive_IT <= USED 0
+HAL_SPI_RxCpltCallback <= USED 0
+HAL_SPI_RxHalfCpltCallback <= USED 0
+HAL_SPI_TransmitReceive_DMA <= USED 0
+HAL_SPI_TransmitReceive_IT <= USED 0
+HAL_SPI_Transmit_DMA <= USED 0
+HAL_SPI_Transmit_IT <= USED 0
+HAL_SPI_TxCpltCallback <= USED 0
+HAL_SPI_TxHalfCpltCallback <= USED 0
+HAL_SPI_TxRxCpltCallback <= USED 0
+HAL_SPI_TxRxHalfCpltCallback <= USED 0
+SPI_ISCRCErrorValid <= USED 0
+__asm___19_stm32f1xx_hal_spi_c_5e7b22bd____REV16 <= USED 0
+__asm___19_stm32f1xx_hal_spi_c_5e7b22bd____REVSH <= USED 0
+__asm___19_stm32f1xx_hal_spi_c_5e7b22bd____RRX <= USED 0
+;FILE stm32f1xx_hal_spi_ex.o
+__asm___22_stm32f1xx_hal_spi_ex_c_5e7b22bd____REV16 <= USED 0
+__asm___22_stm32f1xx_hal_spi_ex_c_5e7b22bd____REVSH <= USED 0
+__asm___22_stm32f1xx_hal_spi_ex_c_5e7b22bd____RRX <= USED 0
+;FILE stm32f1xx_hal_tim.o
+__asm___19_stm32f1xx_hal_tim_c____REV16 <= USED 0
+__asm___19_stm32f1xx_hal_tim_c____REVSH <= USED 0
+__asm___19_stm32f1xx_hal_tim_c____RRX <= USED 0
+;FILE stm32f1xx_hal_tim_ex.o
+__asm___22_stm32f1xx_hal_tim_ex_c____REV16 <= USED 0
+__asm___22_stm32f1xx_hal_tim_ex_c____REVSH <= USED 0
+__asm___22_stm32f1xx_hal_tim_ex_c____RRX <= USED 0
+;FILE stm32f1xx_hal_uart.o
+HAL_HalfDuplex_EnableReceiver <= USED 0
+HAL_HalfDuplex_EnableTransmitter <= USED 0
+HAL_HalfDuplex_Init <= USED 0
+HAL_LIN_Init <= USED 0
+HAL_LIN_SendBreak <= USED 0
+HAL_MultiProcessor_EnterMuteMode <= USED 0
+HAL_MultiProcessor_ExitMuteMode <= USED 0
+HAL_MultiProcessor_Init <= USED 0
+HAL_UART_Abort <= USED 0
+HAL_UART_AbortCpltCallback <= USED 0
+HAL_UART_AbortReceive <= USED 0
+HAL_UART_AbortReceiveCpltCallback <= USED 0
+HAL_UART_AbortReceive_IT <= USED 0
+HAL_UART_AbortTransmit <= USED 0
+HAL_UART_AbortTransmitCpltCallback <= USED 0
+HAL_UART_AbortTransmit_IT <= USED 0
+HAL_UART_Abort_IT <= USED 0
+HAL_UART_DMAPause <= USED 0
+HAL_UART_DMAResume <= USED 0
+HAL_UART_DMAStop <= USED 0
+HAL_UART_DeInit <= USED 0
+HAL_UART_ErrorCallback <= USED 0
+HAL_UART_GetError <= USED 0
+HAL_UART_GetState <= USED 0
+HAL_UART_IRQHandler <= USED 0
+HAL_UART_Receive <= USED 0
+HAL_UART_Receive_DMA <= USED 0
+HAL_UART_Receive_IT <= USED 0
+HAL_UART_RxCpltCallback <= USED 0
+HAL_UART_RxHalfCpltCallback <= USED 0
+HAL_UART_Transmit_DMA <= USED 0
+HAL_UART_Transmit_IT <= USED 0
+HAL_UART_TxCpltCallback <= USED 0
+HAL_UART_TxHalfCpltCallback <= USED 0
+__asm___20_stm32f1xx_hal_uart_c_d497114f____REV16 <= USED 0
+__asm___20_stm32f1xx_hal_uart_c_d497114f____REVSH <= USED 0
+__asm___20_stm32f1xx_hal_uart_c_d497114f____RRX <= USED 0
+;FILE stm32f1xx_it.o
+__asm___14_stm32f1xx_it_c_bb8ca80c____REV16 <= USED 0
+__asm___14_stm32f1xx_it_c_bb8ca80c____REVSH <= USED 0
+__asm___14_stm32f1xx_it_c_bb8ca80c____RRX <= USED 0
+;FILE syscall.o
+__asm___9_syscall_c____REV16 <= USED 0
+__asm___9_syscall_c____REVSH <= USED 0
+__asm___9_syscall_c____RRX <= USED 0
+;FILE system_stm32f1xx.o
+SystemCoreClockUpdate <= USED 0
+__asm___18_system_stm32f1xx_c_5d646a67____REV16 <= USED 0
+__asm___18_system_stm32f1xx_c_5d646a67____REVSH <= USED 0
+__asm___18_system_stm32f1xx_c_5d646a67____RRX <= USED 0
+;FILE usart.o
+HAL_UART_MspDeInit <= USED 0
+__asm___7_usart_c_33c701c6____REV16 <= USED 0
+__asm___7_usart_c_33c701c6____REVSH <= USED 0
+__asm___7_usart_c_33c701c6____RRX <= USED 0
+;FILE user_diskio.o
+__asm___13_user_diskio_c_c1de0e20____REV16 <= USED 0
+__asm___13_user_diskio_c_c1de0e20____REVSH <= USED 0
+__asm___13_user_diskio_c_c1de0e20____RRX <= USED 0

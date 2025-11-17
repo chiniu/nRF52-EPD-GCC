@@ -1,0 +1,6 @@
+--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Middlewares/Third_Party/FatFs/src -I ../Drivers/CMSIS/Include -I ..\User\Examples -I ..\User\Config -I ..\User\e-Paper -I ..\User\Fonts -I ..\User\SDcard -I ..\User\GUI
+-I.\RTE\_epd-demo
+-ID:\KEIL\azwz\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include
+-ID:\KEIL\azwz\ARM\PACK\Keil\STM32F1xx_DFP\2.1.0\Device\Include
+-D__UVISION_VERSION="526" -D_RTE_ -DSTM32F10X_MD -DUSE_HAL_DRIVER -DSTM32F103xB
+-o epd-demo\user_diskio.o --omf_browse epd-demo\user_diskio.crf --depend epd-demo\user_diskio.d --feedback "epd-demo\epd-demo.fed" "../Src/user_diskio.c"
